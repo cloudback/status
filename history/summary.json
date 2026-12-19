@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 294,
-    "timeDay": 252,
-    "timeWeek": 210,
+    "timeDay": 177,
+    "timeWeek": 208,
     "timeMonth": 264,
-    "timeYear": 298,
+    "timeYear": 297,
     "dailyMinutesDown": {}
   },
   {
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 356,
-    "timeDay": 458,
-    "timeWeek": 311,
-    "timeMonth": 368,
+    "timeDay": 350,
+    "timeWeek": 323,
+    "timeMonth": 366,
     "timeYear": 365,
     "dailyMinutesDown": {}
   },
@@ -47,9 +47,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 149,
-    "timeDay": 404,
-    "timeWeek": 300,
-    "timeMonth": 302,
+    "timeDay": 105,
+    "timeWeek": 281,
+    "timeMonth": 295,
     "timeYear": 180,
     "dailyMinutesDown": {}
   },
@@ -64,11 +64,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 169,
-    "timeDay": 429,
-    "timeWeek": 158,
-    "timeMonth": 225,
-    "timeYear": 209,
+    "time": 170,
+    "timeDay": 222,
+    "timeWeek": 169,
+    "timeMonth": 228,
+    "timeYear": 210,
     "dailyMinutesDown": {}
   },
   {
@@ -82,11 +82,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 2422,
-    "timeDay": 2461,
-    "timeWeek": 2368,
-    "timeMonth": 2444,
-    "timeYear": 2496,
+    "time": 2423,
+    "timeDay": 2290,
+    "timeWeek": 2361,
+    "timeMonth": 2442,
+    "timeYear": 2497,
     "dailyMinutesDown": {}
   }
 ]
